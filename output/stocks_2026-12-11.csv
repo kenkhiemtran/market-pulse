@@ -1,0 +1,50 @@
+date,ticker,segment,close,chg_1d_pct,chg_5d_pct,chg_20d_pct,volume_vs_20d_avg
+2026-12-11,SNPS,EDA & Chip IP,442.37,-3.27,3.85,-4.27,1.39
+2026-12-11,CDNS,EDA & Chip IP,297.33,-4.66,-2.9,-9.7,0.71
+2026-12-11,ARM,EDA & Chip IP,152.12,-5.6,-15.31,-25.2,1.36
+2026-12-11,ASML,Semiconductor Equipment (upstream),1247.01,-4.75,-8.86,-18.73,1.26
+2026-12-11,AMAT,Semiconductor Equipment (upstream),296.9,-8.92,-13.71,-24.74,1.16
+2026-12-11,LRCX,Semiconductor Equipment (upstream),177.87,-7.22,-15.68,-24.47,1.16
+2026-12-11,KLAC,Semiconductor Equipment (upstream),136.25,-5.12,-11.69,-15.25,0.98
+2026-12-11,8035.T,Semiconductor Equipment (upstream),7692.0,-4.15,-9.89,-17.33,1.11
+2026-12-11,6857.T,Semiconductor Equipment (upstream),25500.0,-5.61,-8.77,-14.96,0.81
+2026-12-11,TSM,Foundry & Manufacturing,324.26,-4.73,-13.5,-21.31,1.27
+2026-12-11,2330.TW,Foundry & Manufacturing,2010.0,-4.74,-10.77,-14.18,0.91
+2026-12-11,UMC,Foundry & Manufacturing,13.06,-4.18,-9.74,-18.78,0.83
+2026-12-11,GFS,Foundry & Manufacturing,36.35,-5.93,-11.6,-15.17,0.61
+2026-12-11,INTC,Foundry & Manufacturing,53.28,-7.42,-15.51,-14.75,0.82
+2026-12-11,MU,Memory & Storage,709.77,-3.97,-6.74,-12.51,1.26
+2026-12-11,005930.KS,Memory & Storage,175900.0,-5.89,-6.83,-14.61,0.96
+2026-12-11,000660.KS,Memory & Storage,1165000.0,-8.12,-7.02,-2.34,0.84
+2026-12-11,WDC,Memory & Storage,296.74,-5.83,-9.97,-5.24,0.58
+2026-12-11,STX,Memory & Storage,504.57,-6.2,-13.26,-8.55,0.96
+2026-12-11,NVDA,Chip Designers (fabless),125.57,-5.46,-16.6,-27.61,0.72
+2026-12-11,AMD,Chip Designers (fabless),407.45,-6.94,-16.92,-26.31,0.68
+2026-12-11,QCOM,Chip Designers (fabless),151.96,-5.6,-10.1,-13.46,0.79
+2026-12-11,AVGO,Chip Designers (fabless),322.66,1.99,-6.23,-6.53,1.88
+2026-12-11,MRVL,Chip Designers (fabless),145.17,-5.66,-10.08,-14.0,0.73
+2026-12-11,2454.TW,Chip Designers (fabless),3485.0,-8.17,-9.48,-15.41,0.85
+2026-12-11,ANET,Networking & Data Center Hardware,188.07,-3.55,-6.5,-4.38,0.8
+2026-12-11,CSCO,Networking & Data Center Hardware,116.08,-3.72,6.44,15.2,1.14
+2026-12-11,SMCI,Networking & Data Center Hardware,22.37,-6.28,-13.73,-26.49,0.89
+2026-12-11,DELL,Networking & Data Center Hardware,329.99,-6.79,-12.28,-11.69,0.63
+2026-12-11,HPE,Networking & Data Center Hardware,43.76,-7.19,-8.52,-12.6,0.72
+2026-12-11,VRT,Networking & Data Center Hardware,170.46,-7.87,-17.07,-17.41,0.95
+2026-12-11,MSFT,Cloud & Hyperscalers (demand side),441.6,-3.56,-5.46,-15.1,0.95
+2026-12-11,GOOGL,Cloud & Hyperscalers (demand side),271.98,-3.74,-6.69,-7.24,0.95
+2026-12-11,AMZN,Cloud & Hyperscalers (demand side),249.89,-2.97,-3.44,-6.12,0.82
+2026-12-11,META,Cloud & Hyperscalers (demand side),649.34,-0.28,3.48,3.27,1.01
+2026-12-11,ORCL,Cloud & Hyperscalers (demand side),96.76,-2.61,-10.15,-24.63,1.16
+2026-12-11,BABA,Cloud & Hyperscalers (demand side),85.29,-2.58,-2.26,-15.99,0.57
+2026-12-11,AAPL,Devices & Consumer OEM,341.43,-3.08,-1.56,-3.92,0.97
+2026-12-11,2317.TW,Devices & Consumer OEM,206.0,-3.29,-7.62,-14.52,0.76
+2026-12-11,6758.T,Devices & Consumer OEM,4091.0,-0.66,-3.67,-4.44,0.97
+2026-12-11,1810.HK,Devices & Consumer OEM,24.02,-1.07,0.0,-16.77,0.62
+2026-12-11,CRM,Software & AI Platforms,169.42,-3.06,-7.36,-22.29,1.32
+2026-12-11,NOW,Software & AI Platforms,79.95,-4.8,-8.89,-22.2,1.25
+2026-12-11,PLTR,Software & AI Platforms,180.87,-4.0,-0.5,4.91,0.9
+2026-12-11,SAP,Software & AI Platforms,199.28,-3.96,-1.44,-14.87,0.87
+2026-12-11,SNOW,Software & AI Platforms,279.39,-4.4,-1.49,-7.25,1.21
+2026-12-11,ARW,Distribution & Materials,172.44,-4.75,-5.87,-12.92,0.58
+2026-12-11,4063.T,Distribution & Materials,5466.0,-4.44,-8.58,-5.61,1.24
+2026-12-11,LIN,Distribution & Materials,507.98,-2.3,-3.82,-3.23,0.94
